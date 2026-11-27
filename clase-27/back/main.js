@@ -28,7 +28,8 @@ app.use( express.json() )
 app.use( paisesRoute )
 app.use( paisesApiRoute )
 app.use( usuariosApiRoute )
-
+// npx @modelcontextprotocol/inspector
+// pnpm dlx @modelcontextprotocol/inspector
 app.post("/mcp", async (req, res) => {    // Este endpoint es para que el modelo conozca nuestras herramientas y pueda interactuar con ellas
     // Aquí se define el servidor MCP y se registran las herramientas que queremos exponer al modelo
     const server = new McpServer({
